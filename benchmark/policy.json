@@ -1,0 +1,277 @@
+{
+  "calibration": {
+    "default": {
+      "correct": 746,
+      "coverage": 0.8936170212765957,
+      "issued": 1218,
+      "max_residual": 240,
+      "min_margin": 35,
+      "precision": 0.6124794745484401,
+      "queries": 1363
+    },
+    "minimum_issued": 100,
+    "points": [
+      {
+        "correct": 616,
+        "coverage": 0.685986793837124,
+        "issued": 935,
+        "max_residual": 120,
+        "min_margin": 0,
+        "precision": 0.6588235294117647,
+        "queries": 1363
+      },
+      {
+        "correct": 615,
+        "coverage": 0.6837857666911226,
+        "issued": 932,
+        "max_residual": 120,
+        "min_margin": 15,
+        "precision": 0.6598712446351931,
+        "queries": 1363
+      },
+      {
+        "correct": 615,
+        "coverage": 0.6808510638297872,
+        "issued": 928,
+        "max_residual": 120,
+        "min_margin": 35,
+        "precision": 0.6627155172413793,
+        "queries": 1363
+      },
+      {
+        "correct": 603,
+        "coverage": 0.6669112252384446,
+        "issued": 909,
+        "max_residual": 120,
+        "min_margin": 60,
+        "precision": 0.6633663366336634,
+        "queries": 1363
+      },
+      {
+        "correct": 564,
+        "coverage": 0.623624358033749,
+        "issued": 850,
+        "max_residual": 120,
+        "min_margin": 90,
+        "precision": 0.6635294117647059,
+        "queries": 1363
+      },
+      {
+        "correct": 519,
+        "coverage": 0.5685986793837124,
+        "issued": 775,
+        "max_residual": 120,
+        "min_margin": 120,
+        "precision": 0.6696774193548387,
+        "queries": 1363
+      },
+      {
+        "correct": 419,
+        "coverage": 0.4446074834922964,
+        "issued": 606,
+        "max_residual": 120,
+        "min_margin": 180,
+        "precision": 0.6914191419141914,
+        "queries": 1363
+      },
+      {
+        "correct": 736,
+        "coverage": 0.8686720469552458,
+        "issued": 1184,
+        "max_residual": 180,
+        "min_margin": 0,
+        "precision": 0.6216216216216216,
+        "queries": 1363
+      },
+      {
+        "correct": 731,
+        "coverage": 0.8547322083639032,
+        "issued": 1165,
+        "max_residual": 180,
+        "min_margin": 15,
+        "precision": 0.6274678111587982,
+        "queries": 1363
+      },
+      {
+        "correct": 726,
+        "coverage": 0.8371239911958914,
+        "issued": 1141,
+        "max_residual": 180,
+        "min_margin": 35,
+        "precision": 0.6362839614373357,
+        "queries": 1363
+      },
+      {
+        "correct": 698,
+        "coverage": 0.8048422597212033,
+        "issued": 1097,
+        "max_residual": 180,
+        "min_margin": 60,
+        "precision": 0.6362807657247037,
+        "queries": 1363
+      },
+      {
+        "correct": 646,
+        "coverage": 0.7358767424798239,
+        "issued": 1003,
+        "max_residual": 180,
+        "min_margin": 90,
+        "precision": 0.6440677966101694,
+        "queries": 1363
+      },
+      {
+        "correct": 592,
+        "coverage": 0.6654438738077769,
+        "issued": 907,
+        "max_residual": 180,
+        "min_margin": 120,
+        "precision": 0.6527012127894156,
+        "queries": 1363
+      },
+      {
+        "correct": 468,
+        "coverage": 0.5047688921496698,
+        "issued": 688,
+        "max_residual": 180,
+        "min_margin": 180,
+        "precision": 0.6802325581395349,
+        "queries": 1363
+      },
+      {
+        "correct": 760,
+        "coverage": 0.9383712399119589,
+        "issued": 1279,
+        "max_residual": 240,
+        "min_margin": 0,
+        "precision": 0.5942142298670836,
+        "queries": 1363
+      },
+      {
+        "correct": 753,
+        "coverage": 0.9185619955979457,
+        "issued": 1252,
+        "max_residual": 240,
+        "min_margin": 15,
+        "precision": 0.6014376996805112,
+        "queries": 1363
+      },
+      {
+        "correct": 746,
+        "coverage": 0.8936170212765957,
+        "issued": 1218,
+        "max_residual": 240,
+        "min_margin": 35,
+        "precision": 0.6124794745484401,
+        "queries": 1363
+      },
+      {
+        "correct": 713,
+        "coverage": 0.8444607483492297,
+        "issued": 1151,
+        "max_residual": 240,
+        "min_margin": 60,
+        "precision": 0.6194613379669852,
+        "queries": 1363
+      },
+      {
+        "correct": 657,
+        "coverage": 0.764490095377843,
+        "issued": 1042,
+        "max_residual": 240,
+        "min_margin": 90,
+        "precision": 0.6305182341650671,
+        "queries": 1363
+      },
+      {
+        "correct": 601,
+        "coverage": 0.6830520909757887,
+        "issued": 931,
+        "max_residual": 240,
+        "min_margin": 120,
+        "precision": 0.6455424274973147,
+        "queries": 1363
+      },
+      {
+        "correct": 474,
+        "coverage": 0.5157740278796772,
+        "issued": 703,
+        "max_residual": 240,
+        "min_margin": 180,
+        "precision": 0.6742532005689901,
+        "queries": 1363
+      },
+      {
+        "correct": 773,
+        "coverage": 0.9662509170946442,
+        "issued": 1317,
+        "max_residual": 360,
+        "min_margin": 0,
+        "precision": 0.5869400151860289,
+        "queries": 1363
+      },
+      {
+        "correct": 763,
+        "coverage": 0.9398385913426266,
+        "issued": 1281,
+        "max_residual": 360,
+        "min_margin": 15,
+        "precision": 0.5956284153005464,
+        "queries": 1363
+      },
+      {
+        "correct": 754,
+        "coverage": 0.9126925898752751,
+        "issued": 1244,
+        "max_residual": 360,
+        "min_margin": 35,
+        "precision": 0.6061093247588425,
+        "queries": 1363
+      },
+      {
+        "correct": 718,
+        "coverage": 0.8598679383712399,
+        "issued": 1172,
+        "max_residual": 360,
+        "min_margin": 60,
+        "precision": 0.6126279863481229,
+        "queries": 1363
+      },
+      {
+        "correct": 660,
+        "coverage": 0.776962582538518,
+        "issued": 1059,
+        "max_residual": 360,
+        "min_margin": 90,
+        "precision": 0.623229461756374,
+        "queries": 1363
+      },
+      {
+        "correct": 604,
+        "coverage": 0.6918561995597946,
+        "issued": 943,
+        "max_residual": 360,
+        "min_margin": 120,
+        "precision": 0.6405090137857901,
+        "queries": 1363
+      },
+      {
+        "correct": 477,
+        "coverage": 0.5201760821716801,
+        "issued": 709,
+        "max_residual": 360,
+        "min_margin": 180,
+        "precision": 0.6727785613540197,
+        "queries": 1363
+      }
+    ],
+    "selected": null,
+    "target_precision": 0.9
+  },
+  "days": [
+    "2026-10-29",
+    "2026-10-31",
+    "2026-11-05",
+    "2026-11-07"
+  ],
+  "snapshot": "17ed7f84240732cb248032cd4246f0b2c39cb915a46914884b36679b6d45b422"
+}
