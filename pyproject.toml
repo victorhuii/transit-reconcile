@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "transit-reconcile"
+version = "0.1.0"
+description = "Evidence-backed MBTA Blue Line trip reconciliation"
+requires-python = ">=3.11"
+dependencies = ["duckdb==1.4.4"]
+
+[project.optional-dependencies]
+mcp = ["mcp==1.29.0"]
+
+[project.scripts]
+transit-reconcile = "transit_reconcile.__main__:main"
+
+[tool.setuptools]
+packages = ["transit_reconcile"]
+
+[tool.setuptools.package-data]
+transit_reconcile = ["dataset.json"]

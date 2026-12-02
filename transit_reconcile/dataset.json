@@ -1,0 +1,112 @@
+{
+  "days": [
+    {
+      "date": "2026-10-29",
+      "observation": {
+        "bytes": 1781887,
+        "sha256": "4c49a550475a10905d86c012681e9840dd9e42a8d0780c7e20578161a671a3b3",
+        "url": "https://performancedata.mbta.com/lamp/subway-on-time-performance-v1/2026-10-29-subway-on-time-performance-v1.parquet"
+      },
+      "schedule": "20261027",
+      "split": "development"
+    },
+    {
+      "date": "2026-10-30",
+      "observation": {
+        "bytes": 1761493,
+        "sha256": "dd9d5cb9ece48ee6bd31118a25b5c671c1883201763b58ab5969a9a1462c8fa8",
+        "url": "https://performancedata.mbta.com/lamp/subway-on-time-performance-v1/2026-10-30-subway-on-time-performance-v1.parquet"
+      },
+      "schedule": "20261027",
+      "split": "test"
+    },
+    {
+      "date": "2026-10-31",
+      "observation": {
+        "bytes": 997272,
+        "sha256": "39e2045711db327c71505748b6710baacb415e069fbcd36546c772f35460d43d",
+        "url": "https://performancedata.mbta.com/lamp/subway-on-time-performance-v1/2026-10-31-subway-on-time-performance-v1.parquet"
+      },
+      "schedule": "20261027",
+      "split": "development"
+    },
+    {
+      "date": "2026-11-01",
+      "observation": {
+        "bytes": 965524,
+        "sha256": "98546d7f9cdaaa0b4343fbe3507455d292b7c61ae8561e87a2cfe5018a99a541",
+        "url": "https://performancedata.mbta.com/lamp/subway-on-time-performance-v1/2026-11-01-subway-on-time-performance-v1.parquet"
+      },
+      "schedule": "20261027",
+      "split": "test"
+    },
+    {
+      "date": "2026-11-05",
+      "observation": {
+        "bytes": 1769391,
+        "sha256": "cb42930128cd9dce0f2fd2cd10673bc191335e64b3c604c6ffc2842b4cdb05d9",
+        "url": "https://performancedata.mbta.com/lamp/subway-on-time-performance-v1/2026-11-05-subway-on-time-performance-v1.parquet"
+      },
+      "schedule": "20261103",
+      "split": "development"
+    },
+    {
+      "date": "2026-11-06",
+      "observation": {
+        "bytes": 1717203,
+        "sha256": "fe0df684cc81d7a69dfc44927b82c9bc31b76124998e0b93b47a7e30f5f76cc1",
+        "url": "https://performancedata.mbta.com/lamp/subway-on-time-performance-v1/2026-11-06-subway-on-time-performance-v1.parquet"
+      },
+      "schedule": "20261106",
+      "split": "test"
+    },
+    {
+      "date": "2026-11-07",
+      "observation": {
+        "bytes": 1013236,
+        "sha256": "957d6d14f7bb3bc0059646b181b533190d5aaa3ffb6f2850c8a9b6e9201ba8aa",
+        "url": "https://performancedata.mbta.com/lamp/subway-on-time-performance-v1/2026-11-07-subway-on-time-performance-v1.parquet"
+      },
+      "schedule": "20261106",
+      "split": "development"
+    },
+    {
+      "date": "2026-11-08",
+      "observation": {
+        "bytes": 853087,
+        "sha256": "826589977802e46184ff2b58cf5eb78c112e242b7933ce33d62180ad7d976ddf",
+        "url": "https://performancedata.mbta.com/lamp/subway-on-time-performance-v1/2026-11-08-subway-on-time-performance-v1.parquet"
+      },
+      "schedule": "20261106",
+      "split": "test"
+    }
+  ],
+  "route": "Blue",
+  "schedules": {
+    "20261027": {
+      "bytes": 22789743,
+      "end": "20261101",
+      "feed_version": "Fall 2026, 2026-11-03T23:46:00+00:00, version D",
+      "sha256": "e0e39e78a28e3218e9ef6343bcfc3129791dbaeaef258af9eb4f0712fe91b4b3",
+      "start": "20261027",
+      "url": "https://cdn.mbtace.com/archive/20261027.zip"
+    },
+    "20261103": {
+      "bytes": 22137085,
+      "end": "20261105",
+      "feed_version": "Fall 2026, 2026-11-10T20:23:51+00:00, version D",
+      "sha256": "b447f1a94ac3941111df2cac2570db50cfb31a962d575824ae2263373ca7dc76",
+      "start": "20261103",
+      "url": "https://cdn.mbtace.com/archive/20261103.zip"
+    },
+    "20261106": {
+      "bytes": 22280409,
+      "end": "20261111",
+      "feed_version": "Fall 2026, 2026-11-13T21:35:28+00:00, version D",
+      "sha256": "86d1c35e7fdf22d893f33e407df1cb66b0e816654a67649e62cbd77faa113a8f",
+      "start": "20261106",
+      "url": "https://cdn.mbtace.com/archive/20261106.zip"
+    }
+  },
+  "version": 1
+}
