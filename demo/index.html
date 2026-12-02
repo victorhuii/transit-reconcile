@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Transit Reconcile · MBTA Blue Line</title>
+  <meta name="description" content="Inspect recorded MBTA Blue Line trip matches, stop-order evidence and held-out benchmarks.">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="shell bar">
+      <a class="brand" href="./">Transit<span>Reconcile</span></a>
+      <nav aria-label="Project"><a href="#benchmark">Benchmark</a><a href="https://github.com/victorhuii/transit-reconcile">Source</a></nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <h1>Which scheduled train was this?</h1>
+    <p class="intro">Compare nearby MBTA Blue Line trips against observed stops and approach times.</p>
+    <p class="note"><strong>Recorded demo</strong> · Four cases from archived data. Run new queries with the <a href="https://github.com/victorhuii/transit-reconcile#inspect-trip-evidence">local CLI or MCP server</a>.</p>
+    <p id="loading" role="status">Loading recorded examples…</p>
+    <div id="contents" hidden>
+      <section class="work" aria-labelledby="review-title">
+        <div class="head"><h2 id="review-title">Trip match review</h2><span id="status" role="status"></span></div>
+        <label for="case">Recorded case</label>
+        <select id="case"></select>
+        <p id="result-explanation" class="note"></p>
+        <dl id="decision"></dl>
+        <div class="workspace">
+          <section>
+            <h3>Ranked trips</h3>
+            <p class="note">Lower score ranks first. Unmatched observations add a penalty.</p>
+            <div id="candidates"></div>
+          </section>
+          <section class="evidence">
+            <h3>Stop alignment</h3>
+            <p class="note">Approach time minus scheduled arrival, in observed stop order.</p>
+            <canvas id="alignment" width="670" height="235" role="img" aria-label="Residual by stop"></canvas>
+            <p id="matched" class="note"></p>
+            <details><summary>Show matched stops and source rows</summary>
+              <div class="scroll"><table>
+                <thead><tr><th scope="col">Stop</th><th scope="col">Observed</th><th scope="col">Scheduled</th><th scope="col">Δ seconds</th><th scope="col">Parquet row</th><th scope="col">GTFS record</th></tr></thead>
+                <tbody id="stops"></tbody>
+              </table></div>
+            </details>
+          </section>
+        </div>
+        <details><summary>Source files and recorded request</summary><p id="source-files" class="note"></p><pre id="request"></pre></details>
+      </section>
+      <section id="benchmark" class="lower">
+        <h2>Held-out Blue Line benchmark</h2>
+        <p id="cohort" class="note"></p>
+        <div class="scroll"><table>
+          <thead><tr><th scope="col">Method</th><th scope="col">Correct / issued</th><th scope="col">Issued-only precision</th><th scope="col">Coverage</th></tr></thead>
+          <tbody id="metrics"></tbody>
+        </table></div>
+        <p id="weak" class="note"></p>
+        <p class="note">The development sweep did not reach its 90% precision target. The review policy shown is exploratory.</p>
+        <a href="https://github.com/victorhuii/transit-reconcile/blob/main/benchmark/RESULTS.md">Methods, results and limitations</a>
+      </section>
+    </div>
+    <footer>Data provided by MassDOT and the MBTA. Source archives remain local. <a href="https://github.com/mbta/gtfs-documentation/blob/master/developers-license-agreement.pdf">Developer license</a> · <a href="https://performancedata.mbta.com/">MBTA performance archive</a></footer>
+  </main>
+</body>
+</html>
