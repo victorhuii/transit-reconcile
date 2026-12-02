@@ -16,7 +16,7 @@ Pin input objects by hash and resolve the service schedule in effect on each dat
 
 Start with exact observed IDs when genuinely available. For masked or missing IDs, search bounded departures and score the order and timing of independently observed stops. Keep close alternatives and show an explicit defer reason when evidence is inadequate. Preserve source locators and record decisions without assigning unsupported meaning to absent observations.
 
-Use whole service dates for development and test. Compare on identical candidate sets where applicable, report precision at coverage and distinguish the masked recovery task from natural unexplained cases. Start with local Python, DuckDB and stdio MCP. For public deployment use recorded allowlisted evidence on Cloudflare Pages, with no remote data or query service required.
+Use whole service dates for development and test. Compare on identical candidate sets where applicable, report precision at coverage and distinguish the masked recovery task from natural unexplained cases. Start with local Python, DuckDB and stdio MCP. Cloudflare Pages serves recorded evidence from a fixed asset allowlist. The live CLI and MCP use the local read-only catalog. [Deployment](DEPLOYMENT.md)
 
 
 ## Serving path

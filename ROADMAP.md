@@ -5,7 +5,7 @@
 - [x] Phase 2. Implement versioned schedule and observation joins, candidate retrieval, scoring, provenance, ambiguity and MCP.
 - [x] Phase 3. [Verified day-held-out recovery, natural disagreement, timing and failure analysis](benchmark/RESULTS.md).
 - [x] Phase 4. [Recorded demo, source evidence, desktop and mobile screenshots](demo/README.md).
-- [ ] Phase 5. Verify installed CLI/MCP, CI and free public deployment.
+- [x] Phase 5. [Verified installed CLI and MCP, offline CI and the public Pages demo](DEPLOYMENT.md).
 - [ ] Phase 6. Audit correctness, data leakage, release security and benchmark reproducibility.
 - [ ] Phase 7. Publish the portfolio README and educational walkthrough.
 - [ ] Phase 8. Publish three résumé variants and an interview guide.

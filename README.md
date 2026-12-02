@@ -14,12 +14,12 @@ python3 -m unittest discover -s tests -v
 
 Data provided by MassDOT and the MBTA. Original Parquet and GTFS files remain in the ignored `data/sources/` directory. Fetch verifies checksums against the eight-day source lock. The published archive may change and the build fails closed on a mismatch.
 
-[Data and field lineage](docs/DATA.md) · [Research](RESEARCH.md) · [Architecture](ARCHITECTURE.md) · [Roadmap](ROADMAP.md)
+[Data and field lineage](docs/DATA.md) · [Research](RESEARCH.md) · [Architecture](ARCHITECTURE.md) · [Deployment](DEPLOYMENT.md) · [Roadmap](ROADMAP.md)
 
 
 ## Recorded trip review
 
-Compare four archived cases. Select a candidate to inspect stop order, timing residuals and source rows. [Run the walkthrough](demo/README.md) · [Desktop screenshot](docs/screenshots/desktop.png) · [Mobile screenshot](docs/screenshots/mobile.png)
+Compare four archived cases. Select a candidate to inspect stop order, timing residuals and source rows. [Open the hosted review](https://transit-reconcile.pages.dev/) · [Run locally](demo/README.md) · [Desktop screenshot](docs/screenshots/desktop.png) · [Mobile screenshot](docs/screenshots/mobile.png)
 
 ## Inspect trip evidence
 
