@@ -6,6 +6,6 @@
 - [x] Phase 3. [Verified day-held-out recovery, natural disagreement, timing and failure analysis](benchmark/RESULTS.md).
 - [x] Phase 4. [Recorded demo, source evidence, desktop and mobile screenshots](demo/README.md).
 - [x] Phase 5. [Verified installed CLI and MCP, offline CI and the public Pages demo](DEPLOYMENT.md).
-- [ ] Phase 6. Audit correctness, data leakage, release security and benchmark reproducibility.
+- [x] Phase 6. [Independent audit](AUDIT.md), source and benchmark reproduction, and MCP regression fixes.
 - [ ] Phase 7. Publish the portfolio README and educational walkthrough.
 - [ ] Phase 8. Publish three résumé variants and an interview guide.

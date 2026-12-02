@@ -1,0 +1,104 @@
+{
+  "days": {
+    "2026-10-29": {
+      "observation_rows": 4628,
+      "reference_rows": 4651,
+      "scheduled_stop_times": 5148,
+      "scheduled_trips": 430
+    },
+    "2026-10-30": {
+      "masked": {
+        "alignment_correct": 124,
+        "eligible": 302,
+        "issued": 301,
+        "nearest_origin_correct": 91,
+        "nearest_same_stop_correct": 91,
+        "policy_correct": 111,
+        "policy_issued": 239,
+        "pool_reference": 198
+      },
+      "observation_rows": 4240,
+      "reference_rows": 4261,
+      "scheduled_stop_times": 5244,
+      "scheduled_trips": 438
+    },
+    "2026-10-31": {
+      "observation_rows": 3281,
+      "reference_rows": 3300,
+      "scheduled_stop_times": 3692,
+      "scheduled_trips": 308
+    },
+    "2026-11-01": {
+      "masked": {
+        "alignment_correct": 261,
+        "eligible": 280,
+        "issued": 280,
+        "nearest_origin_correct": 97,
+        "nearest_same_stop_correct": 97,
+        "policy_correct": 253,
+        "policy_issued": 264,
+        "pool_reference": 278
+      },
+      "observation_rows": 3383,
+      "reference_rows": 3389,
+      "scheduled_stop_times": 3480,
+      "scheduled_trips": 290
+    },
+    "2026-11-05": {
+      "observation_rows": 5059,
+      "reference_rows": 5067,
+      "scheduled_stop_times": 5148,
+      "scheduled_trips": 430
+    },
+    "2026-11-06": {
+      "masked": {
+        "alignment_correct": 293,
+        "eligible": 395,
+        "issued": 393,
+        "nearest_origin_correct": 89,
+        "nearest_same_stop_correct": 89,
+        "policy_correct": 270,
+        "policy_issued": 338,
+        "pool_reference": 366
+      },
+      "observation_rows": 4878,
+      "reference_rows": 4895,
+      "scheduled_stop_times": 5244,
+      "scheduled_trips": 438
+    },
+    "2026-11-07": {
+      "observation_rows": 3643,
+      "reference_rows": 3650,
+      "scheduled_stop_times": 3692,
+      "scheduled_trips": 308
+    },
+    "2026-11-08": {
+      "masked": {
+        "alignment_correct": 271,
+        "eligible": 290,
+        "issued": 290,
+        "nearest_origin_correct": 132,
+        "nearest_same_stop_correct": 132,
+        "policy_correct": 268,
+        "policy_issued": 280,
+        "pool_reference": 289
+      },
+      "observation_rows": 3480,
+      "reference_rows": 3480,
+      "scheduled_stop_times": 3480,
+      "scheduled_trips": 290
+    }
+  },
+  "files_verified": 11,
+  "source_files_bytes": 78066330,
+  "test_totals": {
+    "alignment_correct": 949,
+    "eligible": 1267,
+    "issued": 1264,
+    "nearest_origin_correct": 409,
+    "nearest_same_stop_correct": 409,
+    "policy_correct": 902,
+    "policy_issued": 1121,
+    "pool_reference": 1131
+  }
+}

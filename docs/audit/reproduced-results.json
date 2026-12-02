@@ -1,0 +1,530 @@
+{
+  "by_day": {
+    "2026-10-30": {
+      "masked_baselines": {
+        "exact_id_masked": {
+          "correct": 0,
+          "coverage": 0.0,
+          "issued": 0,
+          "precision": null
+        },
+        "nearest_origin_departure": {
+          "correct": 91,
+          "coverage": 0.9966887417218543,
+          "issued": 301,
+          "precision": 0.3023255813953488
+        },
+        "nearest_same_stop_time": {
+          "correct": 91,
+          "coverage": 0.9966887417218543,
+          "issued": 301,
+          "precision": 0.3023255813953488
+        },
+        "ordered_stop_alignment": {
+          "correct": 124,
+          "coverage": 0.9966887417218543,
+          "issued": 301,
+          "precision": 0.4119601328903654
+        }
+      },
+      "masked_default": {
+        "correct": 111,
+        "coverage": 0.7913907284768212,
+        "issued": 239,
+        "max_residual": 240,
+        "min_margin": 35,
+        "precision": 0.46443514644351463,
+        "queries": 302
+      },
+      "masked_operational_exact_id": {
+        "correct_by_cohort_definition": 302,
+        "issued": 302
+      },
+      "masked_outcomes": {
+        "candidate": 239,
+        "close_competitors": 24,
+        "insufficient_stop_evidence": 13,
+        "no_candidate": 1,
+        "timing_residual": 25
+      },
+      "masked_pool_recall_count": 198,
+      "masked_queries": 302,
+      "masked_selected": {
+        "correct": 111,
+        "coverage": 0.7913907284768212,
+        "issued": 239,
+        "max_residual": 240,
+        "min_margin": 35,
+        "precision": 0.46443514644351463,
+        "queries": 302
+      },
+      "mean_candidates_all_queries": 7.251,
+      "natural": {
+        "accepted_with_fingerprint": 57,
+        "added_prefix": 95,
+        "agreements": 0,
+        "disagreements": 57,
+        "fingerprint_in_accepted_candidate_pool": 0,
+        "outcomes": {
+          "candidate": 57,
+          "close_competitors": 6,
+          "insufficient_stop_evidence": 13,
+          "no_candidate": 13,
+          "timing_residual": 7
+        },
+        "queries": 96,
+        "weak_unique_fingerprints": 70
+      },
+      "p50_rank_ms": 0.54625,
+      "p95_rank_ms": 0.694667,
+      "runtime_seconds": 0.2145,
+      "shared_issued_subset": {
+        "methods": {
+          "nearest_origin_departure": {
+            "correct": 74,
+            "precision": 0.30962343096234307
+          },
+          "nearest_same_stop_time": {
+            "correct": 74,
+            "precision": 0.30962343096234307
+          },
+          "ordered_stop_alignment": {
+            "correct": 111,
+            "precision": 0.46443514644351463
+          }
+        },
+        "queries": 239
+      }
+    },
+    "2026-11-01": {
+      "masked_baselines": {
+        "exact_id_masked": {
+          "correct": 0,
+          "coverage": 0.0,
+          "issued": 0,
+          "precision": null
+        },
+        "nearest_origin_departure": {
+          "correct": 97,
+          "coverage": 1.0,
+          "issued": 280,
+          "precision": 0.3464285714285714
+        },
+        "nearest_same_stop_time": {
+          "correct": 97,
+          "coverage": 1.0,
+          "issued": 280,
+          "precision": 0.3464285714285714
+        },
+        "ordered_stop_alignment": {
+          "correct": 261,
+          "coverage": 1.0,
+          "issued": 280,
+          "precision": 0.9321428571428572
+        }
+      },
+      "masked_default": {
+        "correct": 253,
+        "coverage": 0.9428571428571428,
+        "issued": 264,
+        "max_residual": 240,
+        "min_margin": 35,
+        "precision": 0.9583333333333334,
+        "queries": 280
+      },
+      "masked_operational_exact_id": {
+        "correct_by_cohort_definition": 280,
+        "issued": 280
+      },
+      "masked_outcomes": {
+        "candidate": 264,
+        "close_competitors": 3,
+        "insufficient_stop_evidence": 3,
+        "timing_residual": 10
+      },
+      "masked_pool_recall_count": 278,
+      "masked_queries": 280,
+      "masked_selected": {
+        "correct": 253,
+        "coverage": 0.9428571428571428,
+        "issued": 264,
+        "max_residual": 240,
+        "min_margin": 35,
+        "precision": 0.9583333333333334,
+        "queries": 280
+      },
+      "mean_candidates_all_queries": 5.165,
+      "natural": {
+        "accepted_with_fingerprint": 6,
+        "added_prefix": 11,
+        "agreements": 0,
+        "disagreements": 6,
+        "fingerprint_in_accepted_candidate_pool": 1,
+        "outcomes": {
+          "candidate": 6,
+          "insufficient_stop_evidence": 2,
+          "no_candidate": 3
+        },
+        "queries": 11,
+        "weak_unique_fingerprints": 6
+      },
+      "p50_rank_ms": 0.347584,
+      "p95_rank_ms": 0.423791,
+      "runtime_seconds": 0.1181,
+      "shared_issued_subset": {
+        "methods": {
+          "nearest_origin_departure": {
+            "correct": 88,
+            "precision": 0.3333333333333333
+          },
+          "nearest_same_stop_time": {
+            "correct": 88,
+            "precision": 0.3333333333333333
+          },
+          "ordered_stop_alignment": {
+            "correct": 253,
+            "precision": 0.9583333333333334
+          }
+        },
+        "queries": 264
+      }
+    },
+    "2026-11-06": {
+      "masked_baselines": {
+        "exact_id_masked": {
+          "correct": 0,
+          "coverage": 0.0,
+          "issued": 0,
+          "precision": null
+        },
+        "nearest_origin_departure": {
+          "correct": 89,
+          "coverage": 0.9949367088607595,
+          "issued": 393,
+          "precision": 0.22646310432569974
+        },
+        "nearest_same_stop_time": {
+          "correct": 89,
+          "coverage": 0.9949367088607595,
+          "issued": 393,
+          "precision": 0.22646310432569974
+        },
+        "ordered_stop_alignment": {
+          "correct": 293,
+          "coverage": 0.9949367088607595,
+          "issued": 393,
+          "precision": 0.7455470737913485
+        }
+      },
+      "masked_default": {
+        "correct": 270,
+        "coverage": 0.8556962025316456,
+        "issued": 338,
+        "max_residual": 240,
+        "min_margin": 35,
+        "precision": 0.7988165680473372,
+        "queries": 395
+      },
+      "masked_operational_exact_id": {
+        "correct_by_cohort_definition": 395,
+        "issued": 395
+      },
+      "masked_outcomes": {
+        "candidate": 338,
+        "close_competitors": 27,
+        "insufficient_stop_evidence": 7,
+        "no_candidate": 2,
+        "timing_residual": 21
+      },
+      "masked_pool_recall_count": 366,
+      "masked_queries": 395,
+      "masked_selected": {
+        "correct": 270,
+        "coverage": 0.8556962025316456,
+        "issued": 338,
+        "max_residual": 240,
+        "min_margin": 35,
+        "precision": 0.7988165680473372,
+        "queries": 395
+      },
+      "mean_candidates_all_queries": 7.289,
+      "natural": {
+        "accepted_with_fingerprint": 18,
+        "added_prefix": 45,
+        "agreements": 0,
+        "disagreements": 18,
+        "fingerprint_in_accepted_candidate_pool": 0,
+        "outcomes": {
+          "candidate": 18,
+          "close_competitors": 2,
+          "insufficient_stop_evidence": 11,
+          "no_candidate": 14
+        },
+        "queries": 45,
+        "weak_unique_fingerprints": 21
+      },
+      "p50_rank_ms": 0.554709,
+      "p95_rank_ms": 0.696458,
+      "runtime_seconds": 0.2431,
+      "shared_issued_subset": {
+        "methods": {
+          "nearest_origin_departure": {
+            "correct": 76,
+            "precision": 0.22485207100591717
+          },
+          "nearest_same_stop_time": {
+            "correct": 76,
+            "precision": 0.22485207100591717
+          },
+          "ordered_stop_alignment": {
+            "correct": 270,
+            "precision": 0.7988165680473372
+          }
+        },
+        "queries": 338
+      }
+    },
+    "2026-11-08": {
+      "masked_baselines": {
+        "exact_id_masked": {
+          "correct": 0,
+          "coverage": 0.0,
+          "issued": 0,
+          "precision": null
+        },
+        "nearest_origin_departure": {
+          "correct": 132,
+          "coverage": 1.0,
+          "issued": 290,
+          "precision": 0.45517241379310347
+        },
+        "nearest_same_stop_time": {
+          "correct": 132,
+          "coverage": 1.0,
+          "issued": 290,
+          "precision": 0.45517241379310347
+        },
+        "ordered_stop_alignment": {
+          "correct": 271,
+          "coverage": 1.0,
+          "issued": 290,
+          "precision": 0.9344827586206896
+        }
+      },
+      "masked_default": {
+        "correct": 268,
+        "coverage": 0.9655172413793104,
+        "issued": 280,
+        "max_residual": 240,
+        "min_margin": 35,
+        "precision": 0.9571428571428572,
+        "queries": 290
+      },
+      "masked_operational_exact_id": {
+        "correct_by_cohort_definition": 290,
+        "issued": 290
+      },
+      "masked_outcomes": {
+        "candidate": 280,
+        "close_competitors": 7,
+        "timing_residual": 3
+      },
+      "masked_pool_recall_count": 289,
+      "masked_queries": 290,
+      "masked_selected": {
+        "correct": 268,
+        "coverage": 0.9655172413793104,
+        "issued": 280,
+        "max_residual": 240,
+        "min_margin": 35,
+        "precision": 0.9571428571428572,
+        "queries": 290
+      },
+      "mean_candidates_all_queries": 5.169,
+      "natural": {
+        "accepted_with_fingerprint": 0,
+        "added_prefix": 0,
+        "agreements": 0,
+        "disagreements": 0,
+        "fingerprint_in_accepted_candidate_pool": 0,
+        "outcomes": {},
+        "queries": 0,
+        "weak_unique_fingerprints": 0
+      },
+      "p50_rank_ms": 0.348458,
+      "p95_rank_ms": 0.41925,
+      "runtime_seconds": 0.1243,
+      "shared_issued_subset": {
+        "methods": {
+          "nearest_origin_departure": {
+            "correct": 125,
+            "precision": 0.44642857142857145
+          },
+          "nearest_same_stop_time": {
+            "correct": 125,
+            "precision": 0.44642857142857145
+          },
+          "ordered_stop_alignment": {
+            "correct": 268,
+            "precision": 0.9571428571428572
+          }
+        },
+        "queries": 280
+      }
+    }
+  },
+  "calibration_met_target": false,
+  "days": [
+    "2026-10-30",
+    "2026-11-01",
+    "2026-11-06",
+    "2026-11-08"
+  ],
+  "environment": {
+    "duckdb": "1.4.4",
+    "platform": "macOS-15.7.3-arm64-arm-64bit-Mach-O",
+    "python": "3.14.2"
+  },
+  "peak_rss_bytes": 106905600,
+  "reported_policy": "exploratory_default",
+  "results": {
+    "masked_baselines": {
+      "exact_id_masked": {
+        "correct": 0,
+        "coverage": 0.0,
+        "issued": 0,
+        "precision": null
+      },
+      "nearest_origin_departure": {
+        "correct": 409,
+        "coverage": 0.9976322020520916,
+        "issued": 1264,
+        "precision": 0.3235759493670886
+      },
+      "nearest_same_stop_time": {
+        "correct": 409,
+        "coverage": 0.9976322020520916,
+        "issued": 1264,
+        "precision": 0.3235759493670886
+      },
+      "ordered_stop_alignment": {
+        "correct": 949,
+        "coverage": 0.9976322020520916,
+        "issued": 1264,
+        "precision": 0.7507911392405063
+      }
+    },
+    "masked_default": {
+      "correct": 902,
+      "coverage": 0.8847671665351223,
+      "issued": 1121,
+      "max_residual": 240,
+      "min_margin": 35,
+      "precision": 0.8046387154326494,
+      "queries": 1267
+    },
+    "masked_operational_exact_id": {
+      "correct_by_cohort_definition": 1267,
+      "issued": 1267
+    },
+    "masked_outcomes": {
+      "candidate": 1121,
+      "close_competitors": 61,
+      "insufficient_stop_evidence": 23,
+      "no_candidate": 3,
+      "timing_residual": 59
+    },
+    "masked_pool_recall_count": 1131,
+    "masked_queries": 1267,
+    "masked_selected": {
+      "correct": 902,
+      "coverage": 0.8847671665351223,
+      "issued": 1121,
+      "max_residual": 240,
+      "min_margin": 35,
+      "precision": 0.8046387154326494,
+      "queries": 1267
+    },
+    "mean_candidates_all_queries": 6.409,
+    "natural": {
+      "accepted_with_fingerprint": 81,
+      "added_prefix": 151,
+      "agreements": 0,
+      "disagreements": 81,
+      "fingerprint_in_accepted_candidate_pool": 1,
+      "outcomes": {
+        "candidate": 81,
+        "close_competitors": 8,
+        "insufficient_stop_evidence": 26,
+        "no_candidate": 30,
+        "timing_residual": 7
+      },
+      "queries": 152,
+      "weak_unique_fingerprints": 97
+    },
+    "p50_rank_ms": 0.415584,
+    "p95_rank_ms": 0.688417,
+    "shared_issued_subset": {
+      "methods": {
+        "nearest_origin_departure": {
+          "correct": 363,
+          "precision": 0.3238180196253345
+        },
+        "nearest_same_stop_time": {
+          "correct": 363,
+          "precision": 0.3238180196253345
+        },
+        "ordered_stop_alignment": {
+          "correct": 902,
+          "precision": 0.8046387154326494
+        }
+      },
+      "queries": 1121
+    }
+  },
+  "selected_examples": {
+    "issued_wrong_reference": {
+      "best": "78879383",
+      "date": "2026-10-30",
+      "event_key": "07e46d6d24e68c5744ccfc9c6f90af7c6d9e0f587fd1478daaa0307cc17c44aa",
+      "nearest_same_stop": "78879364",
+      "observation_count": 12,
+      "reference": "78879339",
+      "route_mode": "masked",
+      "status": "candidate"
+    },
+    "masked_close_competitors": {
+      "best": "78879524",
+      "date": "2026-10-30",
+      "event_key": "0dc6a872a5cea7c7c47e2b01d5b1ecaae495c175a65f3a81cff7f75d9b2b7962",
+      "nearest_same_stop": "78879521",
+      "observation_count": 12,
+      "reference": "78879250",
+      "route_mode": "masked",
+      "status": "close_competitors"
+    },
+    "natural_close_competitors": {
+      "best": "78879208",
+      "date": "2026-10-30",
+      "event_key": "7ffac8e6a57f2b21d81af8599781987e39aac3a93bb08782526983fd6d9112ef",
+      "nearest_same_stop": "78879206",
+      "observation_count": 10,
+      "reference": null,
+      "route_mode": "natural",
+      "status": "close_competitors"
+    },
+    "sequence_recovers_nearest_miss": {
+      "best": "78879414",
+      "date": "2026-10-30",
+      "event_key": "09fc8843fcd30d9b39f8d153922480fd493ac0b16a68ef2fcd61bc4c97f7ec7d",
+      "nearest_same_stop": "78879428",
+      "observation_count": 12,
+      "reference": "78879414",
+      "route_mode": "masked",
+      "status": "candidate"
+    }
+  },
+  "snapshot": "17ed7f84240732cb248032cd4246f0b2c39cb915a46914884b36679b6d45b422",
+  "threshold_lock_digest": "84771248e047e68c40bdd61d5dba2e70e6dd16208e31930d9b21ef13c7deb170",
+  "wall_seconds": 0.7511
+}

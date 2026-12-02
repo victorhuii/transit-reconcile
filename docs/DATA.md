@@ -18,7 +18,7 @@ Stop time records store the original CSV record number, with the header as recor
 | Source field | Use |
 | --- | --- |
 | `move_timestamp` | Earliest archived GTFS-RT incoming or in-transit vehicle-position status for the stop. Acts as an approach-time proxy. |
-| `stop_id` | Exported stop identifier for the native event. Sequencing uses the order of approach timestamps. |
+| `stop_id` | Exported stop ID on LAMP's trip and parent-station event. LAMP can update it from a stopped-at vehicle position, which may be a different packet from the approach timestamp. Sequencing uses observed approach timestamps. |
 | `service_date`, `route_id` | Day partition and scope. Scope and grouping are provided by the archive, so this cannot evaluate route discovery or grouping raw vehicle packets. |
 | `trip_id` | Groups source stop rows within a service day. The reconciliation inputs for masked recovery retain only timestamps and stop IDs; reference IDs are read separately. |
 | `stop_timestamp` | Excluded. LAMP coalesces a vehicle-position stopped timestamp with a trip-update arrival estimate. |
