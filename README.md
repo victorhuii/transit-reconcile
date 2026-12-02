@@ -28,3 +28,8 @@ python3 -m scripts.smoke_mcp --day 2026-10-29 \
 ```
 
 Run `python3 -m transit_reconcile serve` as a stdio subprocess with the built catalog and optional MCP dependencies available. Tool `explain_trip` accepts a date, event key, optional snapshot and masked flag. `list_ambiguous` accepts a date, optional limit, cursor and snapshot. `transit://catalog/manifest` lists available service dates. `transit://snapshot/{snapshot}/day/{day}/trip/{event_key}` returns trip evidence.
+
+
+## Measured results
+
+On 1,267 masked query groups from four held-out service days, ordered alignment recovered 949 of 1,264 issued IDs. Nearest scheduled time at the same stop recovered 409 of the same 1,264. Development calibration did not achieve the 90% precision target. The release exposes provisional candidates and their evidence for review. [Benchmark report](benchmark/RESULTS.md) · [Reproduce](benchmark/README.md)

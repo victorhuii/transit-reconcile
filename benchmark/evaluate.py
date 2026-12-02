@@ -1,5 +1,6 @@
 import argparse
 import json
+import platform
 import resource
 import sys
 import time
@@ -7,6 +8,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from statistics import mean
 from time import perf_counter_ns
+
+import duckdb
 
 from transit_reconcile.match import decide, load_observations, load_schedule, rank
 from transit_reconcile.schedule import service_start
@@ -155,6 +158,9 @@ def quality(rows, thresholds):
             "queries": len(natural), "added_prefix": sum(row["added_prefix"] for row in natural),
             "weak_unique_fingerprints": sum(row["weak"] is not None for row in natural),
             "accepted_with_fingerprint": len(threshold_accepted), "agreements": agreement,
+            "fingerprint_in_accepted_candidate_pool": sum(
+                any(item["trip_id"] == row["weak"] for item in row["ranked"]) for row in threshold_accepted
+            ),
             "disagreements": len(threshold_accepted) - agreement, "outcomes": dict(sorted(natural_outcomes.items())),
         },
         "mean_candidates_all_queries": round(mean(candidate_count), 3) if candidate_count else None,
@@ -216,6 +222,9 @@ def run(path, mode, lock):
     return {
         "snapshot": snapshot, "days": days, "threshold_lock_digest": document_hash(policy),
         "calibration_met_target": selection is not None,
+        "reported_policy": "development_selection" if selection else "exploratory_default",
+        "environment": {"platform": platform.platform(), "python": platform.python_version(),
+                        "duckdb": duckdb.__version__},
         "results": result, "by_day": {day: quality(items, thresholds) | {"runtime_seconds": durations[day]}
                                       for day, items in rows.items()},
         "selected_examples": cases(pooled, thresholds),
