@@ -22,3 +22,5 @@ On four held-out dates, ordered alignment issued 1,264 candidates and recovered 
 [Mobile capture](screenshots/mobile.png) · [Deployment verification](../DEPLOYMENT.md)
 
 Data provided by MassDOT and the MBTA. [Terms and attribution](DATA.md)
+
+[Résumé variants](../RESUME.md) · [Interview guide](../INTERVIEW.md)
