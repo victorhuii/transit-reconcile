@@ -7,5 +7,5 @@
 - [x] Phase 4. [Recorded demo, source evidence, desktop and mobile screenshots](demo/README.md).
 - [x] Phase 5. [Verified installed CLI and MCP, offline CI and the public Pages demo](DEPLOYMENT.md).
 - [x] Phase 6. [Independent audit](AUDIT.md), source and benchmark reproduction, and MCP regression fixes.
-- [ ] Phase 7. Publish the portfolio README and educational walkthrough.
+- [x] Phase 7. Publish the [portfolio README](README.md), [worked trip walkthrough](WALKTHROUGH.md) and [project evidence](docs/PORTFOLIO.md).
 - [ ] Phase 8. Publish three résumé variants and an interview guide.

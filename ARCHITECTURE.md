@@ -30,3 +30,17 @@ Known original IDs can resolve to active trips in operational mode. Inferred can
 ## Recorded review
 
 The exporter executes the local CLI against four fixed cases selected by the benchmark. Evaluation references remain a separate display field. The browser plots actual aligned residuals and exposes both source locators. The benchmark retains its issued-only and coverage denominators. Cases include one wrong suggestion and one genuinely unresolved event. The public build contains projected excerpts and measured aggregates. [Walkthrough](demo/README.md)
+
+## Why these components
+
+| Choice | Trade-off |
+| --- | --- |
+| Versioned static GTFS and LAMP Parquet | The archives give the evaluator historical inputs and source row locators. LAMP provides the event grouping and some fields can combine different vehicle-position packets. This design cannot test raw packet grouping. |
+| DuckDB with local atomic publication | Its native Parquet reader avoids a separate ETL service. A rebuilt catalog activates as a unit. The serving path trusts the local catalog directory and has no remote writer. |
+| Per-stop time window plus ordered alignment | The sorted time index bounds the candidate pool. Python dynamic programming handles repeated and skipped stops with inspectable scoring. An incorrect or missing anchor can keep the reference out of the pool. |
+| Explicit deferral | A threshold separates review candidates from low-evidence events. No measured development point met the 90% target, so the release keeps every inferred candidate provisional. |
+| Local stdio MCP and static Pages demo | The installed SDK carries structured evidence without a network service. The demo gives reviewers a hosted entry point using pinned recordings. Arbitrary queries require the local catalog. |
+
+The evaluation isolates masked-ID recovery on four whole held-out dates. It reports issued-only precision and coverage separately, compares competing methods on the same pool and keeps the natural cohort's weak provider fingerprints outside the ranker. The [benchmark report](benchmark/RESULTS.md) shows per-day performance and failure cases. The [engineering audit](AUDIT.md) independently verifies catalog rows, the scorer and release behavior.
+
+The [worked example](WALKTHROUGH.md) traces one public case from GTFS and Parquet through candidate selection, residual scoring, source provenance and MCP tool responses.
